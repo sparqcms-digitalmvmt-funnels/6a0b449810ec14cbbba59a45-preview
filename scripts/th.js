@@ -303,7 +303,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const endpoint =
     `orders?order_id=${orderids.join(",")}` +
-    `&with=order_offers,customer_address_billing,customer_address_shipping,customer,transactions,cart&pageId=-J1yvrqcbOtxr8HOVOmNMUaRglw3fIuEIzY_7wMVQ7izzKnx-beQiSXMpGRkC14H`
+    `&with=order_offers,customer_address_billing,customer_address_shipping,customer,transactions,cart&pageId=Pe0f_RNCf4vxT_iumUN0R_OeQwkygWu5KBBlutniTwcwBZIAPDM0n1rQv2mxXW76`
 
   const response = await fetch(
     `https://app-cms-api-proxy-staging-001.azurewebsites.net/vrio/${endpoint}`,
